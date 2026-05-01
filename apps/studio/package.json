@@ -28,7 +28,7 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/agent-context": "^0.1.0",
+    "@sanity/agent-context": "^0.3.5",
     "@sanity/asset-utils": "^1.3.0",
     "@sanity/assist": "^5.0.4",
     "@sanity/client": "catalog:",
